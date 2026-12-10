@@ -1685,7 +1685,7 @@ body.sh-lock{overflow:hidden}
 --serif:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 }
 body{background:#fff;font-variant-numeric:tabular-nums;line-height:1.7;-webkit-text-size-adjust:100%}
-html,body{overflow-x:hidden}
+html,body{overflow-x:hidden;overflow-x:clip} /* keeps the sticky header and sidebar working: clip does not create a scroll container */
 [class*="eyebrow"],[class*="label"],[class*="tag"],[class*="count"],.mode-btn small{letter-spacing:.06em!important}
 h1,h2,h3,h4{font-weight:600;letter-spacing:-.01em}
 .app-header{background:#fff;color:var(--ink);border-bottom:1px solid var(--slate-200);box-shadow:none}
